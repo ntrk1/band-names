@@ -11,8 +11,8 @@ class Band {
   });
 
   factory Band.fromMap(Map<String, dynamic> obj) => Band(
-    id: obj['id'],
-    votes: obj['votes'],
-    name: obj['name']
+    id: obj.containsKey('id') ? obj['id'] : 'sin-id',
+    votes: obj.containsKey('votes') ? obj['votes'] : 'sin-votes',
+    name: obj.containsKey('name') ? obj['name'] : 'sin-name',
   );
 }
